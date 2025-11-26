@@ -1,0 +1,38 @@
+header h1{
+ font-size: 50px;
+ font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif'
+ font-weight: bold;
+}
+header, section,footer,nav,article{
+    border: 5px solid rgb(255, 255, 255);
+
+    display:block ;
+}
+body{
+    text-align: center;
+    background:palevioletred;
+}
+.agrupar{
+    background:pink;
+    width:960px;
+    margin:auto;
+    padding: 40px;
+}
+.micabecera {
+    background:rgb(0, 0, 0);
+    border: 1px solid white;
+    color: whitesmoke;
+
+}
+.menu{
+    background:#ccc;
+    padding: 5px 15px;
+    text-align: left;
+}
+.menu li{
+    list-style: none;
+    border:2px solid black;
+    padding:5px;
+    font: bold 14px verdana;
+    display: inline-block;
+}
